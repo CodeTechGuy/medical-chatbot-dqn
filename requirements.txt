@@ -1,0 +1,17 @@
+# flask
+# numpy
+# pandas
+# scikit-learn
+# torch
+# matplotlib
+
+
+flask
+numpy
+pandas
+scikit-learn
+torch
+reportlab
+transformers
+google-generativeai
+gunicorn
